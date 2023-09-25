@@ -1,7 +1,5 @@
-<div style="height: 64px; display: flex; align-items: center;">
-  <img src="https://media.forgecdn.net/avatars/thumbnails/843/993/64/64/638240773247477634.png" alt="Pattern Multi-Tool Icon" height="64" width="64" />
-  <h1 style="margin-left: 20px;">Pattern Multi-Tool</h1>
-</div>
+# ![Pattern Multi-Tool Icon](./assets/multitool.png) Pattern Multi-Tool
+
 
 **Pattern Multi-Tool** allows you to store large quantities of Blank Patterns which you can **euse directly from its inventory to encode new patterns** at any Pattern Terminal. You can increase the Multi-Tool's capacity by opening the tool and adding **Capacity Cards** to its upgrade slots.
 
@@ -23,10 +21,5 @@ You might also have multiple **Pattern Terminals** around your base and keep for
 
 ## Acknowledgments
 
-<div style="display: flex; align-items: center; padding: 10px;">
-  <img src="https://avatars.githubusercontent.com/u/11907282" alt="Exaxxion's Profile Picture" style="border-radius: 50%; width: 30px; height: 30px; margin-right: 10px;">
-  <p style="margin: 0;">
-    Original text by
-    <a href="https://github.com/Exaxxion" target="_blank">Exaxxion</a>
-  </p>
-</div>
+| ![Exaxxion's Profile Picture](https://avatars.githubusercontent.com/u/11907282?s=40) | Original text by [Exaxxion](https://github.com/Exaxxion) |
+|:-:|:-:|
