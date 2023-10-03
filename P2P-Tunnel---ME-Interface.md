@@ -8,9 +8,11 @@ By using **Blocking Mode**, you can make sure only one set of inputs is present 
 
 This feature is particularly useful for parallel crafting, eliminating the need for duplicate Encoded Patterns and surrounding ME Interfaces with machines.
 
+As of October 3, 2023 tunnels natively support [AE2 Fluid Crafting Rework](https://www.curseforge.com/minecraft/mc-mods/ae2-fluid-crafting-rework) and allows delivering fluids both to and from connected ME Fluid/Dual Interfaces.
+
 ## Pushing and Pulling
 
-ME Interface Tunnels function similarly to Item Tunnels in terms of standard I/O operations. They can both push into and pull from connected ME Interfaces at input locations, acting as both source and destination. Think of output Tunnels as ME Interface proxies.
+ME Interface Tunnels function similarly to Item/Fluid Tunnels in terms of standard I/O operations. They can both push into and pull from connected ME Interfaces at input locations, acting as both source and destination. Think of output Tunnels as ME Interface proxies.
 
 ## Short Video
 
