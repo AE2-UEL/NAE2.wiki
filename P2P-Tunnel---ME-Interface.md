@@ -8,7 +8,7 @@ By using **Blocking Mode**, you can make sure only one set of inputs is present 
 
 This feature is particularly useful for parallel crafting, eliminating the need for duplicate Encoded Patterns and surrounding ME Interfaces with machines.
 
-As of October 3, 2023 tunnels natively support [AE2 Fluid Crafting Rework](https://www.curseforge.com/minecraft/mc-mods/ae2-fluid-crafting-rework) and allows delivering fluids both to and from connected ME Fluid/Dual Interfaces.
+As of October 3, 2023 tunnels natively support [AE2 Fluid Crafting Rework](https://www.curseforge.com/minecraft/mc-mods/ae2-fluid-crafting-rework) and allow delivering fluids both to and from connected ME Fluid/Dual Interfaces.
 
 ## Pushing and Pulling
 
