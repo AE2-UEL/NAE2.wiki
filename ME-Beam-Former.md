@@ -8,4 +8,4 @@ The beam updates in real-time based on changes to the blocks along its path. If 
 
 The beam's color matches the cable color of the Beam Former it originates from. If the two devices have different cable colors, the color of the first activated Beam Former takes precedence.
 
-The maximum distance the beam can cover is 30 blocks, or 32 blocks if you include the Beam Formers themselves.
+The maximum distance the beam can cover is 32 blocks, or 34 blocks if you include the Beam Formers themselves.
