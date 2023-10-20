@@ -1,5 +1,3 @@
-# Ctrl+Click to Craft Missing Items
-
 Tweaks the [Just Enough Items](https://www.curseforge.com/minecraft/mc-mods/jei) integration module of Applied Energistics 2 to make it possible to order all missing items from the recipe grid, provided they're all craftable. Shift+Ctrl+Click would also automatically skip the Crafting Plan menu if all requirements are satisfied.
 
 ![JEI Ctrl+Click](./assets/jei_craft.png)
