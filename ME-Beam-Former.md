@@ -9,3 +9,9 @@ The beam updates in real-time based on changes to the blocks along its path. If 
 The beam's color matches the cable color of the Beam Former it originates from. If the two devices have different cable colors, the color of the first activated Beam Former takes precedence.
 
 The maximum distance the beam can cover is 32 blocks, or 34 blocks if you include the Beam Formers themselves.
+
+## Mod interactions
+
+Since 1.5.4, Beam Formers support bloom shaders from [GregTech CE Unofficial](https://www.curseforge.com/minecraft/mc-mods/gregtech-ce-unofficial). The screenshot is courtesy of boby0r.
+
+![Alt text](image-1.png)
