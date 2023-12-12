@@ -2,7 +2,7 @@
 
 New with 1.6.0, these are versions of [Storage Cells](https://appliedenergistics.org/ae2-site-archive/Storage-Cells/index.html) that are just... bigger in capacity, from **256k** to **16384k**. :P
 
-Less space taken, more capacity and threads. Simple as that. No offense, ExtraCells.
+Less space, more capacity. Simple as that. No offense, ExtraCells.
 
 ## Acknowledgments
 
