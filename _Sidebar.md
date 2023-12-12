@@ -5,6 +5,8 @@
   - [[Hyper-Acceleration Card]]
   - [[Void Cell]]
   - [[Reconstruction Chamber]]
+  - [[Dense Cells]]
+    - [[Dense CPU Components]]
   - Tweaks
     - [[Ctrl+Click to Craft Missing Items]]
     - [[Cell View]]
