@@ -1,7 +1,7 @@
 # ![Pattern Multi-Tool Icon](./assets/multitool.png) Pattern Multi-Tool
 
 
-**Pattern Multi-Tool** allows you to store large quantities of Blank Patterns which you can **euse directly from its inventory to encode new patterns** at any Pattern Terminal. You can increase the Multi-Tool's capacity by opening the tool and adding **Capacity Cards** to its upgrade slots.
+**Pattern Multi-Tool** allows you to store large quantities of Blank Patterns which you can **use directly from its inventory to encode new patterns** at any Pattern Terminal. You can increase the Multi-Tool's capacity by opening the tool and adding **Capacity Cards** to its upgrade slots.
 
 You can also store a whole bunch of encoded patterns, and **bulk multiply/divide/add/subtract** the input and output quantities of Processing Patterns, or **clear all the patterns** inside of the Multi-Tool back to Blank Patterns. Keep in mind, however, that any of the mentioned operations turn Crafting Patterns into Processing Patterns automatically.
 
