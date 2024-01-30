@@ -7,6 +7,7 @@
   - [[Reconstruction Chamber]]
   - [[Dense Cells]]
     - [[Dense CPU Components]]
+  - [[ME Storage Exposer]]
   - Tweaks
     - [[Ctrl+Click to Craft Missing Items]]
     - [[Cell View]]
