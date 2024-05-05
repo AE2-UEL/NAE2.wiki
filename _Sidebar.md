@@ -1,12 +1,15 @@
 - [[Home]]
-  - [[Pattern Multi-Tool]]
-  - [[P2P Tunnel - ME Interface]]
-  - [[ME Beam Former]]
-  - [[Void Cell]]
-  - [[Reconstruction Chamber]]
-  - [[Dense Cells]]
-    - [[Dense CPU Components]]
-  - [[ME Storage Exposer]]
+  - Items
+    - [[Pattern Multi-Tool]]
+    - [[Void Cell]]
+  - Blocks
+    - [[Reconstruction Chamber]]
+    - [[Dense Cells]]
+      - [[Dense CPU Components]]
+  - Parts
+    - [[P2P Tunnel - ME Interface]]
+    - [[ME Beam Former]]
+    - [[ME Storage Exposer]]
   - Tweaks
     - [[Ctrl+Click to Craft Missing Items]]
     - [[Cell View]]
