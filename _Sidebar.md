@@ -2,7 +2,6 @@
   - [[Pattern Multi-Tool]]
   - [[P2P Tunnel - ME Interface]]
   - [[ME Beam Former]]
-  - [[Hyper-Acceleration Card]]
   - [[Void Cell]]
   - [[Reconstruction Chamber]]
   - [[Dense Cells]]
@@ -11,3 +10,6 @@
   - Tweaks
     - [[Ctrl+Click to Craft Missing Items]]
     - [[Cell View]]
+  - Upgrades
+    - [[Hyper-Acceleration Card]]
+    - [[Job Auto-Complete Card]]
